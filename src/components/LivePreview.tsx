@@ -18,7 +18,7 @@ const LivePreview = () => {
           <div className="bg-black rounded-b-2xl overflow-hidden">
             <div className="relative w-full aspect-video">
               <iframe
-                src="https://www.youtube.com/embed/gQ3wMqmIoA8?si=UdpSy6y1zOcD6DM8"
+                src="https://www.youtube.com/embed/FFaAsGS_24w"
                 title="TalkScroll Demo Video"
                 className="absolute inset-0 w-full h-full"
                 frameBorder="0"

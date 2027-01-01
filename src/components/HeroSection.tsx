@@ -10,13 +10,11 @@ const HeroSection = () => {
       
       <div className="relative max-w-4xl mx-auto">
         {/* Logo */}
-        <div className="mb-8 inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-gradient-to-br from-teal to-teal/80 p-2 animate-bounce-gentle">
-          <img 
-            src="/logo-128.png" 
-            alt="TalkScroll Logo" 
-            className="w-full h-full object-contain"
-          />
-        </div>
+        <img
+          src="/logo-128.png"
+          alt="TalkScroll Logo"
+          className="mb-8 inline-block w-20 h-20 animate-bounce-gentle"
+        />
         
         <h1 className="text-5xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight animate-fade-in">
           Never lose your train of thought in{" "}

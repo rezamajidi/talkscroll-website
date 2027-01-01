@@ -29,7 +29,7 @@ const HeroSection = () => {
         
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12 animate-fade-in" style={{ animationDelay: '0.4s' }}>
           <Link 
-            href="https://chromewebstore.google.com/detail/talkscroll-master-your-me/inbdjbgalbhagmpdkgjabgabcniahhll?utm_source=twitter&utm_medium=landing-page&utm_campaign=extension-launch"
+            href="https://chromewebstore.google.com/detail/talkscroll-master-your-me/inbdjbgalbhagmpdkgjabgabcniahhll?utm_source=website&utm_medium=landing-page&utm_campaign=extension-launch"
             target="_blank"
             rel="noopener noreferrer"
             size="lg" 

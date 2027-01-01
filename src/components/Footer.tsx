@@ -16,7 +16,7 @@ const Footer = () => {
             TalkScroll.
           </p>
           <Link
-            href="https://chromewebstore.google.com/detail/talkscroll-master-your-me/inbdjbgalbhagmpdkgjabgabcniahhll?utm_source=twitter&utm_medium=landing-page&utm_campaign=extension-launch"
+            href="https://chromewebstore.google.com/detail/talkscroll-master-your-me/inbdjbgalbhagmpdkgjabgabcniahhll?utm_source=website&utm_medium=landing-page&utm_campaign=extension-launch"
             target="_blank"
             rel="noopener noreferrer"
             size="lg"
@@ -31,9 +31,7 @@ const Footer = () => {
         <div className="grid md:grid-cols-4 gap-8 mb-12">
           <div>
             <div className="flex items-center space-x-2 mb-4">
-              <div className="w-8 h-8 bg-gradient-to-br from-teal to-coral rounded-lg flex items-center justify-center text-white font-bold">
-                TS
-              </div>
+              <img src="/logo-128.png" alt="" className="w-8 h-8" />
               <span className="text-xl font-bold">TalkScroll</span>
             </div>
             <p className="text-gray-400 leading-relaxed">
@@ -122,7 +120,7 @@ const Footer = () => {
         {/* Bottom Section */}
         <div className="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
           <div className="text-gray-400 text-sm mb-4 md:mb-0">
-            © 2025 TalkScroll. Made with ❤️ for remote professionals.
+            © 2027 TalkScroll. Made with ❤️ for remote professionals.
           </div>
 
           <div className="flex md:items-center flex-col md:flex-row md:space-x-4 text-sm text-gray-400 self-start">
